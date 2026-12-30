@@ -796,7 +796,7 @@ void ReadParamLM(paramt &PrmtM){
 		ifs>>PrmtM.s1i;
 		ifs>>PrmtM.s2i;
 
-		PrmtM.ki=0.;//CHANGE this FOR COUNTERFACTUAL MODIFICATION inverse LM WIDTH is constant
+		//PrmtM.ki=0.;//CHANGE this FOR COUNTERFACTUAL MODIFICATION inverse LM WIDTH is constant
 		//PrmtM.kd=0.;//FOR COUNTERFACTUAL MODIFICATION direct LM WIDTH is constant
 
 		ifs.close();
